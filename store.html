@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Store — Aura SR</title>
+  <meta name="description" content="Support Aura SR and unlock ranks and in-game coins.">
+
+  <link rel="icon" href="assets/aurasrlogo.png">
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="store">
+
+  <div id="site-header"></div>
+
+  <section class="hero" style="padding-bottom: var(--space-lg);">
+    <div class="caustic-overlay" aria-hidden="true"></div>
+    <div class="wrap hero-inner">
+      <span class="eyebrow"><i class="fa-solid fa-store"></i> Store</span>
+      <h1 style="font-size: clamp(2.2rem, 4vw, 3.2rem);">Support the server. Keep the perks <span class="accent">cosmetic and convenient</span>.</h1>
+      <p class="lede">Ranks add quality-of-life, not combat or economic advantage. Every purchase goes straight back into hosting and events.</p>
+    </div>
+  </section>
+
+  <div class="wrap">
+
+    <section class="depth-section" id="ranks">
+      <span class="depth-tag">RANKS</span>
+      <div class="store-toolbar">
+        <div class="section-head" style="margin-bottom: 0;">
+          <span class="eyebrow">One-time purchase</span>
+          <h2>Server ranks</h2>
+        </div>
+      </div>
+      <div class="rank-grid" id="rankGrid">
+        <!-- Rendered from js/store-data.js — edit RANKS there, not here -->
+      </div>
+    </section>
+
+    <section class="depth-section" id="coins" style="margin-top: var(--space-lg);">
+      <span class="depth-tag">COINS</span>
+      <div class="section-head">
+        <span class="eyebrow">In-game currency</span>
+        <h2>Coin packs</h2>
+        <p>A direct top-up to your in-game balance — useful if you'd rather buy into the market than farm for it.</p>
+      </div>
+      <div class="coin-grid" id="coinGrid">
+        <!-- Rendered from js/store-data.js — edit COIN_PACKS there, not here -->
+      </div>
+    </section>
+
+    <div class="store-note">
+      <i class="fa-solid fa-circle-info"></i>
+      <div>
+        <strong style="color: var(--foam); display: block; margin-bottom: 0.3rem;">How checkout works</strong>
+        Aura SR doesn't have an automated store yet, so purchases are confirmed manually through Discord. Clicking "Buy" or "Get" walks you through the three steps to do that safely.
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ============ Checkout modal ============ -->
+  <div class="modal-overlay" id="checkoutModal">
+    <div class="modal-content">
+      <button class="modal-close" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+      <span class="eyebrow"><i class="fa-solid fa-lock"></i> Manual checkout</span>
+      <h3 style="margin-top: 0.6rem;">Almost there</h3>
+      <span class="modal-item" id="modalItemLine"></span>
+      <p style="font-size: 0.92rem;">We confirm every purchase through a support ticket so there's a record of what you paid for and who approved it.</p>
+      <ol class="modal-steps">
+        <li><span>1</span> Join the Aura SR Discord server.</li>
+        <li><span>2</span> Open a #store-support ticket and include the item above.</li>
+        <li><span>3</span> A staff member will confirm the price and send payment details.</li>
+      </ol>
+      <a href="#" id="modalDiscordLink" target="_blank" rel="noopener" class="btn btn-discord">
+        <i class="fa-brands fa-discord"></i> Open a ticket on Discord
+      </a>
+    </div>
+  </div>
+
+  <div id="site-footer"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/store-data.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

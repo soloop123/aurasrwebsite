@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The World — Aura SR</title>
+  <meta name="description" content="How Aura SR's world, economy, and events actually work.">
+
+  <link rel="icon" href="assets/aurasrlogo.png">
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="server">
+
+  <div id="site-header"></div>
+
+  <section class="hero" style="padding-bottom: var(--space-lg);">
+    <div class="caustic-overlay" aria-hidden="true"></div>
+    <div class="wrap hero-inner">
+      <span class="eyebrow"><i class="fa-solid fa-compass"></i> The world</span>
+      <h1 style="font-size: clamp(2.2rem, 4vw, 3.2rem);">How Aura SR actually <span class="accent">works</span>.</h1>
+      <p class="lede">No marketing copy here — just the systems you'll actually run into in your first week.</p>
+    </div>
+  </section>
+
+  <div class="wrap">
+
+    <section class="depth-section" id="terrain">
+      <span class="depth-tag">-10M &middot; TERRAIN</span>
+      <div class="world-row">
+        <div class="world-figure"><i class="fa-solid fa-mountain-sun"></i></div>
+        <div class="world-copy">
+          <span class="eyebrow">Terrain &amp; biomes</span>
+          <h3>Vanilla generation, tuned for survival pacing</h3>
+          <p>The world runs on standard 1.21 generation with custom ore distribution and biome blending layered on top — meant to smooth out the worst RNG, not replace the game you already know.</p>
+          <ul>
+            <li><i class="fa-solid fa-check"></i> 6,000 block world border, expanded as the population grows</li>
+            <li><i class="fa-solid fa-check"></i> Resource regions reset on a schedule, posted in Discord in advance</li>
+            <li><i class="fa-solid fa-check"></i> No spawn-trapping or grief-by-design biomes</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="depth-section" id="economy">
+      <span class="depth-tag">-22M &middot; ECONOMY</span>
+      <div class="world-row is-reversed">
+        <div class="world-copy">
+          <span class="eyebrow">Claims &amp; economy</span>
+          <h3>Your base is yours. Your prices are yours too.</h3>
+          <p>Land claims protect builds from grief without locking down the whole map. The market is entirely player-run — prices move with supply, and the server doesn't compete with your shop.</p>
+          <ul>
+            <li><i class="fa-solid fa-check"></i> Claim radius scales with playtime, not rank — store ranks add convenience, not advantage</li>
+            <li><i class="fa-solid fa-check"></i> Central market district with rentable shop plots</li>
+            <li><i class="fa-solid fa-check"></i> In-game currency earned through trading, farming, and events — never sold directly for cash</li>
+          </ul>
+        </div>
+        <div class="world-figure"><i class="fa-solid fa-coins"></i></div>
+      </div>
+    </section>
+
+    <section class="depth-section" id="events">
+      <span class="depth-tag">-36M &middot; EVENTS</span>
+      <div class="world-row">
+        <div class="world-figure"><i class="fa-solid fa-flag-checkered"></i></div>
+        <div class="world-copy">
+          <span class="eyebrow">Events &amp; community</span>
+          <h3>Something on the calendar most weeks</h3>
+          <p>Events are run by the community team and rotate to avoid burning anyone out — you'll see a mix of competitive and casual options across a given month.</p>
+          <ul>
+            <li><i class="fa-solid fa-check"></i> Fishing tournaments and build contests, judged and rewarded in-game</li>
+            <li><i class="fa-solid fa-check"></i> Optional guild system for group claims and team events</li>
+            <li><i class="fa-solid fa-check"></i> Schedule and results posted in the #events channel on Discord</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <h2>Read the rules before you spawn in.</h2>
+      <p style="max-width: 460px; margin: 0 auto;">It's a short list, and most of it is what you'd expect from a survival server.</p>
+      <div class="cta-band-actions">
+        <a href="rules.html" class="btn btn-primary"><i class="fa-solid fa-scroll"></i> View the rules</a>
+        <a href="store.html" class="btn btn-ghost"><i class="fa-solid fa-store"></i> Visit the store</a>
+      </div>
+    </section>
+
+  </div>
+
+  <div id="site-footer"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/store-data.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
